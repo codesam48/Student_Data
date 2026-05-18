@@ -36,7 +36,7 @@ function render(study) {
         resultlDiv.appendChild(newDiv)
     });
 };
-
+render(student)
 const error = document.querySelector(".error")
 const searchInput = document.querySelector('.input');
 searchInput.addEventListener('input', (e)=> {  
